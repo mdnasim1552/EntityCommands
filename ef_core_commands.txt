@@ -24,3 +24,4 @@ Unblock-File .\dotnet-tools.json
 Get-Item .\dotnet-tools.json -Stream *
 dotnet ef migrations add CashBook --project PosManagement.Migrations.Sqlite --startup-project PosManagement.Migrations.Sqlite --context PosManagement.Data.ApplicationDbContext --output-dir Migrations
 dotnet ef migrations add ShopSettings --project PosManagement.Migrations.SqlServer --startup-project PosManagement.Migrations.SqlServer --context PosManagement.Data.ApplicationDbContext --output-dir Migrations
+dotnet ef database update --project PosManagement.Migrations.SqlServer --startup-project PosManagement.Migrations.SqlServer --connection "Server=Dell-MuhammadU;Database=PosManagementDb_mohakhali_branch;Trusted_Connection=True;TrustServerCertificate=True"
